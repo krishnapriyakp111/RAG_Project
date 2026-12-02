@@ -1,0 +1,2 @@
+
+RAG (Retrieval‑Augmented Generation) is an AI technique where a system first retrieves relevant information from external sources—such as documents, databases, or the web—and then uses a large language model to generate an answer based on that retrieved evidence. It was introduced in 2020 and is widely used to reduce hallucinations and provide up‑to‑date, source‑grounded responses.
